@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Barbara McClintock"
+  navbar:
+    right:
+      - icon: github
+        href: https://github.com/
+        aria-label: GitHub
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Research Focus"
+        href: research_focus.qmd
+      - text: "Portfolio"
+        href: portfolio.qmd
+
+format:
+  html:
+    css: styles.css
+    toc: true
+    
+page-footer:
+    center:
+      - text: "Built with love and Quarto"
+      - href: https://quarto.org
